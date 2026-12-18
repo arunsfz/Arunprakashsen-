@@ -7,8 +7,8 @@ BBA (General) student at Bhawanipur Global Campus.
 | Level | Institution | Period | Marks |
 |-------|-------------|--------|-------|
 | BBA – General | Bhawanipur Global Campus | 2026 – 2030 (current) | In progress |
-| Class 12 | — | Completed 2025/2026 | 56% |
-| Class 10 | — | Completed 2023/2024 | 60% |
+| Class 12 |Bihani acadamy | Completed 2025/2026 | 56% |
+| Class 10 |Pailan world school| Completed 2023/2024 | 60% |
 
 ## About
 
